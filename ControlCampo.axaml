@@ -1,0 +1,8 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="FormularioInscripcion.ControlCampo">
+    <Grid ColumnDefinitions="155, *">
+        <TextBlock Grid.Column="0" x:Name="TituloTextBlock" VerticalAlignment="Center"/>
+        <TextBox Grid.Column="1" x:Name="CampoTextBox"/>
+    </Grid>
+</UserControl>
